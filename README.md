@@ -12,7 +12,7 @@ report of everything it changed.
 Built for the everyday chore of *"this export is a mess — make it usable."*
 
 > 📖 **New here?** Read the full step-by-step guide:
-> [How to Clean Messy Excel Data with Python](https://excelguru.io/category/tutorials/) on ExcelGuru.io.
+> [How to Clean Messy Excel Data With Python](https://excelguru.io/tutorials/clean-messy-excel-data-with-python/) on ExcelGuru.io.
 
 ## Features
 
