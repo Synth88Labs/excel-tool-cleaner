@@ -1,0 +1,7 @@
+ Order ID , Customer Name , Amount , Region
+001,  acme corp  ,"1,200",west
+002,BETA   llc,900,East
+002,BETA   llc,900,East
+003, gamma inc ,,North
+,,,
+004,Delta Co,$450,south
